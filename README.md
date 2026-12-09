@@ -11,7 +11,7 @@
 
 I'm an aspiring tech entrepreneur and AI/ML developer based at **VIT-AP University** with a passion for building impactful, scalable solutions that solve real-world problems.
 
-* 🎓 Pursuing an Integrated M.Tech in **AI & Machine Learning** at VIT-AP.
+* 🎓 Pursuing an Integrated M.Tech in **Computer Science and Engineering** at VIT-AP.
 * 🚀 Founder of **RICE (AgriTech)** and have collaborated with wellness & gaming startups.
 * 🧠 Skilled in machine learning, full-stack development, and project leadership.
 * 🎤 Represented ventures at pitch competitions and successfully led cross-functional teams.
